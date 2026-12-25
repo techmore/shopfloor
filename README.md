@@ -18,7 +18,7 @@ scripts and are **not** part of the committed application yet.
 
 ## Requirements
 
-- Ruby 3.4.1 (see `.ruby-version`)
+- Ruby 3.4.13 (see `.ruby-version`)
 - PostgreSQL 14+ (the app, cache, queue and cable stores are all Postgres)
 - `libpq-dev`, `libyaml-dev` and a C toolchain for native gems
 

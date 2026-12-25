@@ -29,14 +29,14 @@
         <div class="text-slate-500">│</div>
         <div class="text-slate-500">│  <span class="text-indigo-300">Apple Silicon Mac — Dev</span></div>
         <div class="text-slate-500">│  └── Multipass (Ubuntu 24.04 VM)</div>
-        <div class="text-slate-500">│      ├── Ruby 3.4.1 + Rails (via asdf)</div>
+        <div class="text-slate-500">│      ├── Ruby 3.4.13 + Rails (via asdf)</div>
         <div class="text-slate-500">│      ├── PostgreSQL 16</div>
         <div class="text-slate-500">│      ├── Redis 7</div>
         <div class="text-slate-500">│      └── foreman → Puma + Solid Queue + Tailwind</div>
         <div class="text-slate-500">│</div>
         <div class="text-slate-500">│  <span class="text-indigo-300">Production: Rocky Linux</span></div>
         <div class="text-slate-500">│  └── Incus / LXD system containers</div>
-        <div class="text-slate-500">│      ├── <span class="text-green-400">app</span>       Ruby 3.4.1 + Rails + Puma</div>
+        <div class="text-slate-500">│      ├── <span class="text-green-400">app</span>       Ruby 3.4.13 + Rails + Puma</div>
         <div class="text-slate-500">│      ├── <span class="text-green-400">worker</span>    Solid Queue worker</div>
         <div class="text-slate-500">│      ├── <span class="text-green-400">postgres</span>  PostgreSQL 16</div>
         <div class="text-slate-500">│      └── <span class="text-green-400">redis</span>     Redis 7</div>
@@ -110,10 +110,10 @@ echo '. "$HOME/.asdf/asdf.sh"' >> ~/.bashrc
 echo '. "$HOME/.asdf/completions/asdf.bash"' >> ~/.bashrc
 source ~/.bashrc
 
-echo "=== Ruby 3.4.1 ==="
+echo "=== Ruby 3.4.13 ==="
 asdf plugin add ruby
-asdf install ruby 3.4.1
-asdf global ruby 3.4.1
+asdf install ruby 3.4.13
+asdf global ruby 3.4.13
 
 echo "=== Node.js 22 ==="
 asdf plugin add nodejs
@@ -216,7 +216,7 @@ set :branch, "main"
 set :deploy_to, "/home/deploy/shopfloor"
 set :keep_releases, 5
 
-set :rvm_ruby_version, "3.4.1"
+set :rvm_ruby_version, "3.4.13"
 
 set :linked_files, %w[config/master.key config/database.yml]
 set :linked_dirs, %w[log tmp/pids tmp/cache tmp/sockets storage public/uploads]

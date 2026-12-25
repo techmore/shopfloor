@@ -26,10 +26,10 @@ echo '. "$HOME/.asdf/completions/asdf.bash"' >> "$HOME/.bashrc"
 # Source for this session
 . "$HOME/.asdf/asdf.sh"
 
-echo "=== Installing Ruby 3.4.1 ==="
+echo "=== Installing Ruby 3.4.13 ==="
 asdf plugin add ruby
-asdf install ruby 3.4.1
-asdf global ruby 3.4.1
+asdf install ruby 3.4.13
+asdf global ruby 3.4.13
 
 echo "=== Installing Node.js 22 ==="
 asdf plugin add nodejs
