@@ -38,7 +38,8 @@ To point at another server set `DATABASE_URL`, for example
 
 ### Demo accounts
 
-`db/seeds.rb` creates one user per role, all with the password `password123`:
+Outside production, `db/seeds.rb` creates one user per role, all with the password
+`password123`:
 
 | Role | Email |
 | --- | --- |
@@ -52,6 +53,9 @@ To point at another server set `DATABASE_URL`, for example
 
 Roles are ordered viewer < operator < author < reviewer < approver < scheduler <
 admin; `User#role_at_least?(:reviewer)` compares against that order.
+
+In production it creates no demo users. To create the first admin, set `ADMIN_EMAIL`
+and `ADMIN_PASSWORD` and run `bin/rails db:seed`.
 
 ## Running the tests
 

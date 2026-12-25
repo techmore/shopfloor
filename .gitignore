@@ -39,3 +39,6 @@
 
 # Ignore locally-installed gems (bundle install --path vendor/bundle)
 /vendor/bundle
+
+# Written by scripts/setup.sh with the demo sign-ins and the VM address
+/credentials.txt
