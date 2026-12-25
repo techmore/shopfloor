@@ -11,7 +11,7 @@
 #   1. Installs Multipass if missing (via Homebrew)
 #   2. Creates the Ubuntu VM (4 CPU, 8GB RAM, 50GB disk)
 #   3. Mounts the project into the VM
-#   4. Installs Ruby 3.4.1, Node 22, Postgres, Redis inside the VM
+#   4. Installs Ruby 3.4.13, Node 22, Postgres, Redis inside the VM
 #   5. Creates the Rails app with all models, auth, frontend
 #   6. Seeds the database with demo users
 #   7. Shows you the URL to open in your browser
@@ -103,10 +103,10 @@ multipass exec "$VM_NAME" -- bash << 'BOOTSTRAP'
   echo '. "$HOME/.asdf/asdf.sh"' >> "$HOME/.bashrc"
   source "$HOME/.asdf/asdf.sh"
 
-  echo "--- Installing Ruby 3.4.1 ---"
+  echo "--- Installing Ruby 3.4.13 ---"
   asdf plugin add ruby
-  asdf install ruby 3.4.1
-  asdf global ruby 3.4.1
+  asdf install ruby 3.4.13
+  asdf global ruby 3.4.13
 
   echo "--- Installing Node.js 22 ---"
   asdf plugin add nodejs
